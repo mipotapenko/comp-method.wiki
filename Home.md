@@ -56,5 +56,4 @@ The simplest formulation of Euclid's algorithm is given by Knuth in the answer t
 
 **Output**
 
-    {m, n} pairs:{{854,886},{364,276},{172,219},{624,263},{407,664},{706,241},{72,790},{568,729},{422,994},{75,289}}
     GCDs found by alg: {2,4,1,1,1,1,2,1,2,1}
